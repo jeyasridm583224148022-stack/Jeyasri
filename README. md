@@ -1,8 +1,6 @@
-# Even or Odd Checker
-
-num = int(input("Enter a number: "))
-
-if num % 2 == 0:
-    print("Even number")
-else:
-    print("Odd number")
+# Jeya
+name : Jeya sri D. M
+Department: AI&ML
+reg no: 583224148022
+year: 2nd year
+this repository created by URL github
